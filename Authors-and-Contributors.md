@@ -12,6 +12,8 @@
 * [Hammond13](https://github.com/hammond13) (MVC connector maintainer)
 * [Zsombor Franczia](https://github.com/frzsombor) Great thoughts & improvements
 
+# Security 
+* [Diwakar Deuja](https://github.com/DQN-Hacker) (Web Security Nepal) discovered a security issue
 
 #Translation
 
