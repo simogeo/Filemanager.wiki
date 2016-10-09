@@ -168,3 +168,9 @@ You can enable the [jquery custom scrollbar plugin](https://github.com/malihu/ma
 `directory` Default value _"_Open.png"_. Default directory icon.
 
 `default` Default value _"default.png"_. Default file icon.
+
+## The _system_ section
+
+`locale` Default value _"en_US.UTF-8"_. Default locale to prevent encoding issue, utf-8 is needed.
+
+`timezone` Default value _"UTC"_. You can choose a value from http://php.net/manual/fr/timezones.php
