@@ -25,6 +25,7 @@
 * Danish : http://www.marci.dk/
 * Dutch : Riaan Los
 * English : Jason Huck
+* Farsi (Persian) [[https://github.com/miladganjali]]
 * Finnish : Teemu Rasi
 * French  : Simon Georget
 * German : ?
